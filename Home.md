@@ -21,7 +21,7 @@ Extract the example.zip and you find three `.pdb`, a `set_view.txt`, a `activity
 - If your protein contains a cofactor or ligand, which is located close to the surface, it will change the surface electrostatics. Therefore, you have to provide a `.mol2` file with the coordinates and atom types.
 - Click in **pymol** on the ligand or cofactor and export it as `.mol2` file. It is very important that you export the `.mol2` file from the .pdb file you also load to **pHmap**, otherwise the ligand has other coordinates.
 ### Limitation
-- Hence, the ligand within the `.pdb` file will be ignored, you can only run one ligand file, because **pdb2pqr** and **abps** only support one ligand file. If you have different proteins with different ligands, you have to run pHmap for each individual structure.
+- Hence, the ligand within the `.pdb` file will be ignored, you can only run one ligand file, because **pdb2pqr** and **abps** only support one ligand file. If you have different proteins with different ligands, you have to run **pHmap** for each individual structure.
 
 ## Re-run pHmap
 
